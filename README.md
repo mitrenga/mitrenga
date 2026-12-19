@@ -8,7 +8,7 @@ I write online remakes of classic games in plain JavaScript, plus a few other sm
 
 **[svision](https://github.com/mitrenga/svision)** is my main project: a dependency-free library and toolkit for building web graphics applications, above all remakes of retro games.
 
-- **Graphics:** HTML canvas 2D with models of the ZX Spectrum, Commodore 64, Atari 8-bit, VGA / MS-DOS, Super Nintendo, raster arcade monitors and a text terminal; vector (XY) monitors drawn in SVG; 3D scenes through WebGL2.
+- **Graphics:** HTML canvas 2D with models of the ZX Spectrum, Commodore 64, Amstrad CPC, Atari 8-bit, VGA / MS-DOS, Super Nintendo, raster arcade monitors and a text terminal; vector (XY) monitors drawn in SVG; 3D scenes through WebGL2.
 - **Sound:** Web Audio API with models of the sound chips AY, SID, POKEY and OPL2 (AdLib), the discrete arcade sound boards, PCM samples and MIDI.
 - **Input:** keyboard, mouse, gamepad and touch screen, with remappable controls.
 - **PWA:** every application can be installed and runs offline. The ES2018 baseline keeps it working on older browsers and smart TVs.
@@ -33,7 +33,7 @@ Ich schreibe Online-Remakes klassischer Spiele in reinem JavaScript und einige w
 
 **[svision](https://github.com/mitrenga/svision)** ist mein Hauptprojekt: eine Bibliothek mit Werkzeugen ohne externe Abhängigkeiten für grafische Webanwendungen, vor allem für Remakes von Retro-Spielen.
 
-- **Grafik:** HTML Canvas 2D mit Modellen von ZX Spectrum, Commodore 64, Atari 8-Bit, VGA / MS-DOS, Super Nintendo, Raster-Arcade-Monitoren und einem Textterminal; Vektormonitore (XY) in SVG; 3D-Szenen über WebGL2.
+- **Grafik:** HTML Canvas 2D mit Modellen von ZX Spectrum, Commodore 64, Amstrad CPC, Atari 8-Bit, VGA / MS-DOS, Super Nintendo, Raster-Arcade-Monitoren und einem Textterminal; Vektormonitore (XY) in SVG; 3D-Szenen über WebGL2.
 - **Ton:** Web Audio API mit Modellen der Soundchips AY, SID, POKEY und OPL2 (AdLib), der diskreten Arcade-Soundplatinen, PCM-Samples und MIDI.
 - **Eingabe:** Tastatur, Maus, Gamepad und Touchscreen, mit frei belegbarer Steuerung.
 - **PWA:** Jede Anwendung lässt sich installieren und läuft offline. Dank ES2018 als Basis funktioniert sie auch in älteren Browsern und auf Smart-TVs.
@@ -58,7 +58,7 @@ Escribo remakes en línea de juegos clásicos en JavaScript puro y algunos otros
 
 **[svision](https://github.com/mitrenga/svision)** es mi proyecto principal: una biblioteca con herramientas, sin dependencias externas, para crear aplicaciones gráficas web, sobre todo remakes de juegos retro.
 
-- **Gráficos:** HTML canvas 2D con modelos de ZX Spectrum, Commodore 64, Atari de 8 bits, VGA / MS-DOS, Super Nintendo, monitores arcade de trama y un terminal de texto; monitores vectoriales (XY) dibujados en SVG; escenas 3D mediante WebGL2.
+- **Gráficos:** HTML canvas 2D con modelos de ZX Spectrum, Commodore 64, Amstrad CPC, Atari de 8 bits, VGA / MS-DOS, Super Nintendo, monitores arcade de trama y un terminal de texto; monitores vectoriales (XY) dibujados en SVG; escenas 3D mediante WebGL2.
 - **Sonido:** Web Audio API con modelos de los chips de sonido AY, SID, POKEY y OPL2 (AdLib), las placas de sonido discretas de las máquinas arcade, muestras PCM y MIDI.
 - **Entrada:** teclado, ratón, gamepad y pantalla táctil, con controles reasignables.
 - **PWA:** cada aplicación se puede instalar y funciona sin conexión. La base ES2018 permite que funcione también en navegadores antiguos y televisores inteligentes.
@@ -83,7 +83,7 @@ Scrivo remake online di giochi classici in JavaScript puro e alcuni altri piccol
 
 **[svision](https://github.com/mitrenga/svision)** è il mio progetto principale: una libreria con strumenti, senza dipendenze esterne, per creare applicazioni grafiche web, soprattutto remake di giochi retro.
 
-- **Grafica:** HTML canvas 2D con modelli di ZX Spectrum, Commodore 64, Atari 8 bit, VGA / MS-DOS, Super Nintendo, monitor arcade raster e un terminale testuale; monitor vettoriali (XY) disegnati in SVG; scene 3D tramite WebGL2.
+- **Grafica:** HTML canvas 2D con modelli di ZX Spectrum, Commodore 64, Amstrad CPC, Atari 8 bit, VGA / MS-DOS, Super Nintendo, monitor arcade raster e un terminale testuale; monitor vettoriali (XY) disegnati in SVG; scene 3D tramite WebGL2.
 - **Audio:** Web Audio API con modelli dei chip sonori AY, SID, POKEY e OPL2 (AdLib), delle schede audio discrete dei cabinati arcade, campioni PCM e MIDI.
 - **Input:** tastiera, mouse, gamepad e touch screen, con comandi rimappabili.
 - **PWA:** ogni applicazione si può installare e funziona offline. La base ES2018 la fa funzionare anche su browser meno recenti e smart TV.
@@ -108,7 +108,7 @@ Píšu online remaky klasických her v čistém JavaScriptu a několik dalších
 
 **[svision](https://github.com/mitrenga/svision)** je můj hlavní projekt: knihovna s nástroji bez externích závislostí pro tvorbu grafických webových aplikací, především remaků retro her.
 
-- **Grafika:** HTML canvas 2D s modely ZX Spectra, Commodoru 64, osmibitového Atari, VGA / MS-DOS, Super Nintenda, rastrových arkádových monitorů a textového terminálu; vektorové (XY) monitory kreslené v SVG; 3D scény přes WebGL2.
+- **Grafika:** HTML canvas 2D s modely ZX Spectra, Commodoru 64, Amstradu CPC, osmibitového Atari, VGA / MS-DOS, Super Nintenda, rastrových arkádových monitorů a textového terminálu; vektorové (XY) monitory kreslené v SVG; 3D scény přes WebGL2.
 - **Zvuk:** Web Audio API s modely zvukových čipů AY, SID, POKEY a OPL2 (AdLib), diskrétních zvukových desek arkádových automatů, PCM samply a MIDI.
 - **Vstup:** klávesnice, myš, gamepad a dotyková obrazovka, s přemapovatelným ovládáním.
 - **PWA:** každou aplikaci lze nainstalovat a běží i offline. Díky základu ES2018 funguje i ve starších prohlížečích a na chytrých televizích.
