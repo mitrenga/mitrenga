@@ -2,7 +2,7 @@
 
 ## English
 
-I write online remakes of classic games in plain JavaScript, and I keep my own content under my own control.
+I write online remakes of classic games in plain JavaScript, plus a few other small projects.
 
 ### svision
 
@@ -27,7 +27,7 @@ Self-hosted archives for photos, videos and music: [gallery](https://github.com/
 
 ## Deutsch
 
-Ich schreibe Online-Remakes klassischer Spiele in reinem JavaScript und behalte meine eigenen Inhalte unter eigener Kontrolle.
+Ich schreibe Online-Remakes klassischer Spiele in reinem JavaScript und einige weitere kleine Projekte.
 
 ### svision
 
@@ -52,7 +52,7 @@ Selbst gehostete Archive für Fotos, Videos und Musik: [gallery](https://github.
 
 ## Español
 
-Escribo remakes en línea de juegos clásicos en JavaScript puro y mantengo mi propio contenido bajo mi propio control.
+Escribo remakes en línea de juegos clásicos en JavaScript puro y algunos otros proyectos pequeños.
 
 ### svision
 
@@ -77,7 +77,7 @@ Archivos autoalojados para fotos, vídeos y música: [gallery](https://github.co
 
 ## Italiano
 
-Scrivo remake online di giochi classici in JavaScript puro e tengo i miei contenuti sotto il mio controllo.
+Scrivo remake online di giochi classici in JavaScript puro e alcuni altri piccoli progetti.
 
 ### svision
 
@@ -102,7 +102,7 @@ Archivi self-hosted per foto, video e musica: [gallery](https://github.com/mitre
 
 ## Čeština
 
-Píšu online remaky klasických her v čistém JavaScriptu a vlastní obsah si držím pod vlastní kontrolou.
+Píšu online remaky klasických her v čistém JavaScriptu a několik dalších malých projektů.
 
 ### svision
 
